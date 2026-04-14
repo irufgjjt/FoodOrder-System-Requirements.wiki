@@ -7,6 +7,7 @@ Functional Requirements (FR)
 - FR05: The system shall allow users to place orders
 - FR06: The system shall allow users to track order status
 - FR04: The system shall allow admin to manage restaurant listings
+
 Non-Functional Requirements (NFR)
 - NFR01: The system shall load pages within 3 seconds 
 - NFR02: The system shall be available 24/7
